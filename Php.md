@@ -1,4 +1,5 @@
 # Funzionamento php
+linguaggio lato **server** rende le pagine web dinamiche
 come funziona il _php_:
 1. Apertura porta seriale
 1. Legge una riga
